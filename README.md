@@ -25,7 +25,7 @@ Built to practice **Java fundamentals**, **HTTP networking**, **JSON parsing**, 
 ```
 .
 ├── Main.java
-└── gson-2.11.0.jar   # dependency (if not using Maven)
+└── gson-2.11.0.jar
 ```
 
 ---
@@ -112,25 +112,4 @@ This project was created to gain experience with Java’s most important concept
 - Network requests using `HttpClient`  
 - JSON parsing with Gson  
 - Clean separation of responsibilities  
-- Managing data with Collections  
-
-Perfect preparation for real-world backend development.
-
----
-
-## 🧩 Possible Improvements
-
-If you want to extend the project later:
-
-- Save tracked coins to a file  
-- Display charts (ASCII or GUI)
-- Add more financial metrics (market cap, volume)
-- Implement a Spring Boot version with REST endpoints
-- Cache API results to reduce requests
-
----
-
-## 👤 Author
-
-**Simon Nawara**  
-Built as part of preparation for a Java technical interview at Sopra Steria.
+- Managing data with Collections
